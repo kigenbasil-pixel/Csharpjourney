@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Csharpjourney": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
